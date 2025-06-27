@@ -1,2 +1,3 @@
-# github-profile-analyzer
-Input a github username and see a range of results about their profile
+# Github Profile Analyzer
+
+A web-app made with Vite and React
